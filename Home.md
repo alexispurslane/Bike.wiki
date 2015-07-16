@@ -11,15 +11,23 @@ Detailed installation instructions
     ./configure.bat
     ./bin/bike
 
-### Linux
+### Linux (From Source)
+
     git clone https://github.com/christopherdumas/Bike.git
     cd Bike/
     ./configure
     ./bin/bike
-### OS X
+
+### Linux (Linuxbrew)
+
+
+
+### OS X (From Source)
 
     git clone https://github.com/christopherdumas/Bike.git
-    cd Bike/
-    # You might need to install ruby.
-    ./configure # Install all the needed GEMs
-    ./bin/bike # Get started!
+    cd Bike/.
+    ./configure
+    ./bin/bike
+
+### OS X (Gem)
+### OS X (Homebrew)
